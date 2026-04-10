@@ -1,0 +1,98 @@
+.off-canvas{
+    background-color: rgb(0, 183, 255);
+}
+    
+.slide-bar{
+    background-color: rgb(158, 214, 236);
+}
+
+.dog-item {
+    list-style: none;
+    background-color: white;
+    margin-bottom: 10px;
+    padding: 10px 80px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: 500;
+}
+
+.dog-item:hover {
+    background-color: #0d6efd;
+    color: white;
+    transform: translateX(5px);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.dog-list {
+    padding: 10px;
+}
+
+.sub-box {
+    background-color: white;
+    border-radius: 10px;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.sub-box:hover {
+    background-color: orange;
+    color: white;
+    transform: scale(1.05);
+}
+
+/* Main breed list (NO dot) */
+.dog-list {
+    list-style: none;
+}
+
+/* Sub-breed list (WITH dot) */
+.dog-list ul {
+    list-style: disc;
+    padding-left: 20px;
+}
+
+/* Optional: better spacing */
+.dog-list li {
+    margin: 5px 0;
+}
+
+.img-section {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+/* Card fix */
+.card {
+    height: 250px;   
+    overflow: hidden;
+}
+
+/* Image fix */
+.card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;   /* IMPORTANT */
+    border-radius: 8px;
+}
+
+.dog-card-outer {
+    padding: 10px;
+}
+
+.img-section {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.card {
+    height: 250px;
+    overflow: hidden;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    /* transform: scale(1.05); */
+}
+
